@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b20d8659652d46078230b0eba90e4018" Name="Diagram1">
+        <EntityTypeShape EntityType="PR14Model.FilmsGenres" Width="1.5" PointX="3" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Genres" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Halls" Width="1.5" PointX="3.75" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.HallTipes" Width="1.5" PointX="1.5" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.MovieGenres" Width="1.5" PointX="3" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Movies" Width="1.5" PointX="0.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Seats" Width="1.5" PointX="6" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Sessions" Width="1.5" PointX="6" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.SessionSeats" Width="1.5" PointX="8.25" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Users" Width="1.5" PointX="9" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PR14Model.Tickets" Width="1.5" PointX="11.25" PointY="5.625" IsExpanded="true" />
+        <AssociationConnector Association="PR14Model.FK_FilmsGenres_Genres" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_FilmsGenres_Movies" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_MovieGenres_Genres" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Halls_HallTipes" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Sessions_Halls" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_MovieGenres_Movies" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Sessions_Movies" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_SessionSeats_Seats" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Tickets_Seats" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_SessionSeats_Sessions" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Tickets_Sessions" ManuallyRouted="false" />
+        <AssociationConnector Association="PR14Model.FK_Tickets_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
